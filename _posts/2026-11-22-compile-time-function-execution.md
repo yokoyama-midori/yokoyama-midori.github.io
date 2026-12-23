@@ -2,7 +2,7 @@
 title: AtCoder に登録したら解くべき精選過去問 10 問を C++ のコンパイル時計算で解いてみた
 date: 2026-12-21 14:30 0900
 categories: [競技プログラミング]
-tags: [AtCoder, C++]
+tags: [AtCoder, Cpp]
 ---
 
 この記事は [C++ Advent Calendar 2026](https://qiita.com/advent-calendar/2026/cxx) 21 日目の記事です。
