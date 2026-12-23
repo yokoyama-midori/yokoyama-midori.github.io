@@ -9,17 +9,10 @@
 
 /* append your custom style below */
 // https://singurilla.pages.dev/posts/what-font-should-i-specificate/ から
-body {
-    font-family: "BIZ UDPゴシック", "Source Sans Pro", sans-serif;
-}
-
-/* append your custom style below */
-
-@import url('https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+Mono:wght@600&display=swap');
 
 :root {
-  --bs-body-font-family:  sans-serif, "Noto Sans Mono", "BIZ UDPゴシック", "Source Sans Pro";
-  --bs-font-monospace: monospace, "Noto Sans Mono";
+  --bs-body-font-family: "Noto Sans JP", "Source Sans Pro", sans-serif;
+  --bs-font-monospace: "Noto Sans Mono", "Noto Sans JP", monospace;
 }
 
 body {
@@ -27,7 +20,7 @@ body {
 }
 
 time {
-  font-family: "Source Sans Pro", "Microsoft Yahei", sans-serif;
+  font-family: "Noto Sans JP", "Source Sans Pro", sans-serif;
 }
 
 .site-subtitle.fst-italic {
@@ -35,21 +28,33 @@ time {
 }
 
 #archives .date.day {
-  font-family: sans-serif;
+  font-family: var(--bs-body-font-family);
 }
 
 header .post-desc, .site-title, #search-results a, h5, h4, h3, h2, h1 {
-  font-family: monospace, "Noto Sans Mono", "Source Sans Pro";
+  font-family: var(--bs-font-monospace);
   font-weight: bold;
 }
 
+#toc-bar .label {
+  font-family: var(--bs-font-monospace);
+}
+
 button, input, optgroup, select, textarea,
-#panel-wrapper .panel-heading {
-  font-family: monospace;
+#panel-wrapper .panel-heading,
+#toc-wrapper .panel-heading,
+#toc-solo-trigger .label {
+  font-family: var(--bs-font-monospace);
 }
 
 .tag, .post-tag {
-  font-family: monospace;
+  font-family: var(--bs-font-monospace);
+}
+
+#notification.toast .toast-body,
+#toc-popup .header .label,
+#toc-popup #toc-popup-content {
+  font-family: var(--bs-body-font-family);
 }
 
 @media (prefers-color-scheme: dark) {
